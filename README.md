@@ -1,5 +1,5 @@
 # Secure-your-own-pc
-Basic tutorial to help yourself finding if you have been hacked or not.
+Basic tutorial to help yourself finding if you have been hacked or not on a Windows pc.
 
 Steps :
 1. Verification of malicious users
