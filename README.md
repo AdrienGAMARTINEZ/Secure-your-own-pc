@@ -7,3 +7,5 @@ Steps :
 3. Surveillance of the network
 4. Inspection of everything that goes on when the pc is starting
 5. Look into the integrity of the pc
+
+Hope it helps you learn a bit about security and reassure you by seeing everything is alright !
