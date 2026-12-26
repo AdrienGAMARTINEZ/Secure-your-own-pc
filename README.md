@@ -1,5 +1,5 @@
 # Secure-your-own-pc
-Basic code to help yourself finfing if you have been haceked or not.
+Basic tutorial to help yourself finding if you have been haceked or not.
 
 Steps :
 1. Verification of malicious users
